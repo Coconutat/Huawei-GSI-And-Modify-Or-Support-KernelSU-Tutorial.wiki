@@ -1,1 +1,2 @@
-Welcome to the Huawei_P10_Play_And_Repair_Tutorial wiki!
+欢迎来到如何把玩华为P10和修复P10的WIki页面。   
+>“青年的朝气倘已消失、前进的好奇心已衰退以后、人生就没有意义” -- 穆勒
